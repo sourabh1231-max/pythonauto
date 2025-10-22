@@ -23,3 +23,4 @@ pytest -q
 - The sample test uses `https://www.rahulshettyacademy.com/loginpagePractise/`.
 - For headless CI runs, set headless=True in `conftest.py` or set an env var and adapt the fixture.
 - Screenshots for failed tests are saved to `screenshots/`.
+# pythonauto
