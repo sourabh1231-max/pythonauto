@@ -1,0 +1,106 @@
+Traceback (most recent call last):
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/_pytest/runner.py", line 344, in from_call
+    result: TResult | None = func()
+                             ~~~~^^
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/_pytest/runner.py", line 246, in <lambda>
+    lambda: runtest_hook(item=item, **kwds), when=when, reraise=reraise
+            ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/pluggy/_hooks.py", line 512, in __call__
+    return self._hookexec(self.name, self._hookimpls.copy(), kwargs, firstresult)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/pluggy/_manager.py", line 120, in _hookexec
+    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 167, in _multicall
+    raise exception
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 139, in _multicall
+    teardown.throw(exception)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/_pytest/logging.py", line 850, in pytest_runtest_call
+    yield
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 139, in _multicall
+    teardown.throw(exception)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 53, in run_old_style_hookwrapper
+    return result.get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/pluggy/_result.py", line 103, in get_result
+    raise exc.with_traceback(tb)
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 38, in run_old_style_hookwrapper
+    res = yield
+          ^^^^^
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 139, in _multicall
+    teardown.throw(exception)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/_pytest/capture.py", line 900, in pytest_runtest_call
+    return (yield)
+            ^^^^^
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 139, in _multicall
+    teardown.throw(exception)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/_pytest/skipping.py", line 263, in pytest_runtest_call
+    return (yield)
+            ^^^^^
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 121, in _multicall
+    res = hook_impl.function(*args)
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/_pytest/runner.py", line 178, in pytest_runtest_call
+    item.runtest()
+    ~~~~~~~~~~~~^^
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/_pytest/python.py", line 1671, in runtest
+    self.ihook.pytest_pyfunc_call(pyfuncitem=self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/pluggy/_hooks.py", line 512, in __call__
+    return self._hookexec(self.name, self._hookimpls.copy(), kwargs, firstresult)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/pluggy/_manager.py", line 120, in _hookexec
+    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 167, in _multicall
+    raise exception
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 121, in _multicall
+    res = hook_impl.function(*args)
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/_pytest/python.py", line 157, in pytest_pyfunc_call
+    result = testfunction(**testargs)
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/tests/test_summary_page.py", line 37, in test_Checkout_Page
+    summary.product_selection()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/pages/summary_page.py", line 15, in product_selection
+    pl=self.get_text(self.product)
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/pages/base_page.py", line 25, in get_text
+    el = self.wait.until(EC.visibility_of_element_located(by_locator))
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/selenium/webdriver/support/wait.py", line 129, in until
+    value = method(self._driver)
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/selenium/webdriver/support/expected_conditions.py", line 217, in _predicate
+    return _element_if_visible(driver.find_element(*locator))
+                               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/selenium/webdriver/remote/webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/selenium/webdriver/remote/webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/selenium/webdriver/remote/errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidSelectorException: Message: invalid selector: An invalid or illegal selector was specified
+  (Session info: chrome=141.0.7390.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Stacktrace:
+0   chromedriver                        0x00000001034875f0 cxxbridge1$str$ptr + 2894960
+1   chromedriver                        0x000000010347f52c cxxbridge1$str$ptr + 2861996
+2   chromedriver                        0x0000000102fa55ec _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 74324
+3   chromedriver                        0x0000000102fab2b4 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 98076
+4   chromedriver                        0x0000000102fad5e0 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 107080
+5   chromedriver                        0x0000000102fad688 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 107248
+6   chromedriver                        0x0000000102fecb88 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 366576
+7   chromedriver                        0x000000010302e458 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 635072
+8   chromedriver                        0x0000000102fe1178 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 318944
+9   chromedriver                        0x000000010344b33c cxxbridge1$str$ptr + 2648508
+10  chromedriver                        0x000000010344e918 cxxbridge1$str$ptr + 2662296
+11  chromedriver                        0x000000010342bdbc cxxbridge1$str$ptr + 2520124
+12  chromedriver                        0x000000010344f200 cxxbridge1$str$ptr + 2664576
+13  chromedriver                        0x000000010341d52c cxxbridge1$str$ptr + 2460588
+14  chromedriver                        0x000000010346ebec cxxbridge1$str$ptr + 2794092
+15  chromedriver                        0x000000010346ed70 cxxbridge1$str$ptr + 2794480
+16  chromedriver                        0x000000010347f178 cxxbridge1$str$ptr + 2861048
+17  libsystem_pthread.dylib             0x000000018e6d0c08 _pthread_start + 136
+18  libsystem_pthread.dylib             0x000000018e6cbba8 thread_start + 8
+

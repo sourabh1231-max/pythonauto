@@ -1,0 +1,21 @@
+Could not capture screenshot: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.108)
+Stacktrace:
+0   chromedriver                        0x0000000104d0f5f0 cxxbridge1$str$ptr + 2894960
+1   chromedriver                        0x0000000104d0752c cxxbridge1$str$ptr + 2861996
+2   chromedriver                        0x000000010482d5ec _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 74324
+3   chromedriver                        0x0000000104807198 chromedriver + 143768
+4   chromedriver                        0x000000010489d3fc _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 532580
+5   chromedriver                        0x00000001048b5fb8 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 633888
+6   chromedriver                        0x0000000104869178 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 318944
+7   chromedriver                        0x0000000104cd333c cxxbridge1$str$ptr + 2648508
+8   chromedriver                        0x0000000104cd6918 cxxbridge1$str$ptr + 2662296
+9   chromedriver                        0x0000000104cb3dbc cxxbridge1$str$ptr + 2520124
+10  chromedriver                        0x0000000104cd7200 cxxbridge1$str$ptr + 2664576
+11  chromedriver                        0x0000000104ca552c cxxbridge1$str$ptr + 2460588
+12  chromedriver                        0x0000000104cf6bec cxxbridge1$str$ptr + 2794092
+13  chromedriver                        0x0000000104cf6d70 cxxbridge1$str$ptr + 2794480
+14  chromedriver                        0x0000000104d07178 cxxbridge1$str$ptr + 2861048
+15  libsystem_pthread.dylib             0x000000018e6d0c08 _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000018e6cbba8 thread_start + 8

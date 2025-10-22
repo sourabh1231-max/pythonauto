@@ -1,0 +1,92 @@
+Traceback (most recent call last):
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/_pytest/runner.py", line 344, in from_call
+    result: TResult | None = func()
+                             ~~~~^^
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/_pytest/runner.py", line 246, in <lambda>
+    lambda: runtest_hook(item=item, **kwds), when=when, reraise=reraise
+            ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/pluggy/_hooks.py", line 512, in __call__
+    return self._hookexec(self.name, self._hookimpls.copy(), kwargs, firstresult)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/pluggy/_manager.py", line 120, in _hookexec
+    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 167, in _multicall
+    raise exception
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 139, in _multicall
+    teardown.throw(exception)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/_pytest/logging.py", line 850, in pytest_runtest_call
+    yield
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 139, in _multicall
+    teardown.throw(exception)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 53, in run_old_style_hookwrapper
+    return result.get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/pluggy/_result.py", line 103, in get_result
+    raise exc.with_traceback(tb)
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 38, in run_old_style_hookwrapper
+    res = yield
+          ^^^^^
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 139, in _multicall
+    teardown.throw(exception)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/_pytest/capture.py", line 900, in pytest_runtest_call
+    return (yield)
+            ^^^^^
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 139, in _multicall
+    teardown.throw(exception)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/_pytest/skipping.py", line 263, in pytest_runtest_call
+    return (yield)
+            ^^^^^
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 121, in _multicall
+    res = hook_impl.function(*args)
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/_pytest/runner.py", line 178, in pytest_runtest_call
+    item.runtest()
+    ~~~~~~~~~~~~^^
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/_pytest/python.py", line 1671, in runtest
+    self.ihook.pytest_pyfunc_call(pyfuncitem=self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/pluggy/_hooks.py", line 512, in __call__
+    return self._hookexec(self.name, self._hookimpls.copy(), kwargs, firstresult)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/pluggy/_manager.py", line 120, in _hookexec
+    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 167, in _multicall
+    raise exception
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 121, in _multicall
+    res = hook_impl.function(*args)
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/_pytest/python.py", line 157, in pytest_pyfunc_call
+    result = testfunction(**testargs)
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/tests/test_summary_page.py", line 29, in test_add_to_cart
+    shop.checkout()
+    ~~~~~~~~~~~~~^^
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/pages/Cart_Page.py", line 32, in checkout
+    self.click(self.Checkout_Page)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/pages/base_page.py", line 13, in click
+    el = self.wait.until(EC.element_to_be_clickable(by_locator))
+  File "/Users/sourabhshrivastava/Downloads/pytest_selenium_pom_sample/.venv/lib/python3.13/site-packages/selenium/webdriver/support/wait.py", line 138, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+0   chromedriver                        0x000000010496f5f0 cxxbridge1$str$ptr + 2894960
+1   chromedriver                        0x000000010496752c cxxbridge1$str$ptr + 2861996
+2   chromedriver                        0x000000010448d5ec _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 74324
+3   chromedriver                        0x00000001044d4fb4 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 367644
+4   chromedriver                        0x0000000104516458 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 635072
+5   chromedriver                        0x00000001044c9178 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 318944
+6   chromedriver                        0x000000010493333c cxxbridge1$str$ptr + 2648508
+7   chromedriver                        0x0000000104936918 cxxbridge1$str$ptr + 2662296
+8   chromedriver                        0x0000000104913dbc cxxbridge1$str$ptr + 2520124
+9   chromedriver                        0x0000000104937200 cxxbridge1$str$ptr + 2664576
+10  chromedriver                        0x000000010490552c cxxbridge1$str$ptr + 2460588
+11  chromedriver                        0x0000000104956bec cxxbridge1$str$ptr + 2794092
+12  chromedriver                        0x0000000104956d70 cxxbridge1$str$ptr + 2794480
+13  chromedriver                        0x0000000104967178 cxxbridge1$str$ptr + 2861048
+14  libsystem_pthread.dylib             0x000000018e6d0c08 _pthread_start + 136
+15  libsystem_pthread.dylib             0x000000018e6cbba8 thread_start + 8
+
